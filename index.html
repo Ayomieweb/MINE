@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="stylesheet" href="SAFEPLACE-3.CSS">
+  <title>IFEMI</title>
+</head>
+<body>
+
+  <main>
+    <h2>Welcome</h2>
+  <input type="text" id="username" placeholder="Your name" required>
+  <button onclick="login()">Login</button>
+
+    
+  </main>
+  
+  <script>
+    function login() {
+      let user = document.getElementById("username").value;
+
+      // If the username is correct, redirect to another page
+      if (user === "Ifeoluwa") {
+        window.location.href = "home.html";
+      } else {
+        alert("Wrong name. Try again.");
+      }
+    }
+    alert("enter your name to see what's inside")
+  </script>
+
+  
+</body>
+</html>
+
+
